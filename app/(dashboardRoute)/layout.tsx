@@ -8,7 +8,7 @@ export default function DashboardLayout({
   driver: React.ReactNode;
   user: React.ReactNode;
 }>) {
-  const role = "admin";
+  const role = "admin" as "admin" | "driver" | "user";
 
   return <div>
     {role === "admin" && admin}
